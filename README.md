@@ -33,6 +33,7 @@ build.bat
 | `src/pdfread.py` | PDFの文字・囲み・斜線の読み取り |
 | `src/engine.py` | 照合 |
 | `src/report.py` | HTML出力 |
+| `src/app.ico` | アプリのアイコン |
 | `src/項目定義.json` | 照合する項目。PDFの見出しの言い方はここに追加 |
 
 ## 注意

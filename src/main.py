@@ -32,7 +32,10 @@ def gui():
     try:
         import ctypes; ctypes.windll.shcore.SetProcessDpiAwareness(1)
     except Exception: pass
-    r = tk.Tk(); r.title("重説チェッカー（オフライン）"); r.minsize(720, 330); r.columnconfigure(0, weight=1)
+    r = tk.Tk(); r.title("重説チェッカー（オフライン）"); r.minsize(720, 330)
+    try: r.iconbitmap(default=os.path.join(getattr(sys, "_MEIPASS", HERE), "app.ico"))
+    except tk.TclError: pass
+    r.columnconfigure(0, weight=1)
     ttk.Style().configure(".", font=("Yu Gothic UI", 11))
     f = ttk.Frame(r, padding=20); f.grid(sticky="nsew"); f.columnconfigure(1, weight=1)
     ttk.Label(f, text="重要事項説明書のPDFとEXCELを照合します", font=("Yu Gothic UI", 15, "bold")).grid(columnspan=3, sticky="w")
