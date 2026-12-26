@@ -1,0 +1,12 @@
+# 物件・個人情報を含むファイルは入れない
+*.xls
+*.xlsx
+*.xlsm
+*.pdf
+*.html
+# 生成物
+*.exe
+*.spec
+build/
+dist/
+__pycache__/
